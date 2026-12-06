@@ -14,19 +14,10 @@
 /*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
 /*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
-SET @MYSQLDUMP_TEMP_LOG_BIN = @@SESSION.SQL_LOG_BIN;
-SET @@SESSION.SQL_LOG_BIN= 0;
 
 --
 -- GTID state at the beginning of the backup 
 --
-
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0c4c3771-d839-11ef-843e-221dbe2fd3f4:1-22,
-24ca948d-ad5a-11ef-a81d-12603e7cf52d:1-53,
-5ab69598-cdd9-11ef-99c7-66d840af8f18:1-15,
-966a0061-bfe2-11ef-a10d-0affd6a64d6f:1-58,
-c70334a1-ef06-11ef-b3ef-ee9eab824ec3:1-96';
-
 --
 -- Table structure for table `albums`
 --
@@ -236,7 +227,6 @@ LOCK TABLES `users` WRITE;
 INSERT INTO `users` VALUES (1,'user1','user1@example.com','administrator','2024-12-09 12:36:16','https://writestylesonline.com/wp-content/uploads/2016/08/Follow-These-Steps-for-a-Flawless-Professional-Profile-Picture-1024x1024.jpg',20,3),(2,'user2','user2@example.com','hashed_password2','2024-12-09 12:36:16','https://sm.askmen.com/t/askmen_in/article/f/facebook-p/facebook-profile-picture-affects-chances-of-gettin_fr3n.1200.jpg',1,0),(3,'user3','user3@example.com','hashed_password3','2024-12-09 12:36:16','https://3.bp.blogspot.com/-9YDmRdOQO5Y/W7ql9HZvhDI/AAAAAAAADJc/4WizmhdNBiArkst_o_3ArR2RmSyaYCCoACLcBGAs/s1600/-social%2Bmedia%2Bprofile%2Bpicture-3.jpg',0,1),(5,'monstar','damonster@him.fr','IcanSwallowAB0ttle?$','2024-12-25 16:35:06','https://wallpapers.com/images/hd/cute-cat-sunglasses-profile-picture-mw7qp9gjrp272zky.jpg',0,0);
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
-SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
