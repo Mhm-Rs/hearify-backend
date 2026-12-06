@@ -8,7 +8,6 @@ This app handles the business logic of the Hearify Application. It is made of a 
 
 To use the containerized version of the backend, follow these steps :
 - Navigate to the root of the project 
-- Run ```mvn clean package``` to generate a .jar of the app
 - Run ```docker compose up -d --build``` to launch both the backend app and the mySQL containers.
 - The app will start at ```localhost:5001```.
 
